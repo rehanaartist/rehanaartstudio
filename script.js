@@ -41,7 +41,7 @@ const PAINTINGS = [
     image: "blue-morning-silence.jpeg",
     medium: "Oil on canvas",
     size: "12 × 12 inches",
-    price: "130 USD (Shipping included)",
+    price: "150 USD (Shipping included)",
     status: "available",
     description: ""
   },
