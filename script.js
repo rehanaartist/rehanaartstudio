@@ -28,6 +28,15 @@ const SITE = {
 
 const PAINTINGS = [
   {
+    title: "The World in Motion",
+    image: "The-world-in-motion.jpg",
+    medium: "Oil on canvas",
+    size: "12 × 12 inches",
+    price: "160 USD (Shipping included)",
+    status: "available",
+    description: ""
+  },
+  {
     title: "Blue Morning Silence",
     image: "blue-morning-silence.jpeg",
     medium: "Oil on canvas",
