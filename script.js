@@ -46,6 +46,15 @@ const PAINTINGS = [
     description: ""
   },
   {
+    title: "The Long Way Back",
+    image: "The-long-way-back.jpeg",
+    medium: "Oil on canvas",
+    size: "8 × 8 inches",
+    price: "110 USD (Shipping included)",
+    status: "available",
+    description: ""
+  },
+  {
     title: "That House",
     image: "that-house.jpeg",
     medium: "Oil on canvas",
