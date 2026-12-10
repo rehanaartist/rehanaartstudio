@@ -28,6 +28,15 @@ const SITE = {
 
 const PAINTINGS = [
   {
+    title: "Blush Hour",
+    image: "Blush-hour.jpeg",
+    medium: "Oil on canvas",
+    size: "8 × 8 inches",
+    price: "110 USD (Shipping included)",
+    status: "available",
+    description: ""
+  },
+  {
     title: "The World in Motion",
     image: "The-world-in-motion.jpg",
     medium: "Oil on canvas",
